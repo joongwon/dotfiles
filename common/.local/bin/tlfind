@@ -118,3 +118,9 @@ pkg="${pkgs[$((n-1))]:-}"
 
 echo "installing $pkg"
 sudo "$tlmgr_bin" install "$pkg"
+if [ $? -ne 0 ]; then
+  echo "tlmgr install failed"
+  echo "try running:"
+  echo "  tlupd"
+  exit 1
+fi

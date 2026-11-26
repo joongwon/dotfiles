@@ -1,5 +1,6 @@
 source ~/.profile
 alias grep='grep --color=auto'
+alias ls='ls --color=auto'
 
 # The following lines were added by compinstall
 # zstyle :compinstall filename '/home/jwahn/.zshrc'
@@ -9,6 +10,7 @@ zstyle :compinstall filename '$HOME/.zshrc'
 autoload -Uz compinit
 compinit
 # End of lines added by compinstall
+#
 # Lines configured by zsh-newuser-install
 HISTFILE=~/.histfile
 HISTSIZE=1000
@@ -29,22 +31,7 @@ eval $(opam env)
 
 command -v direnv >/dev/null 2>&1 && eval "$(direnv hook zsh)"
 
-# [ -n "$XTERM_VERSION" ] && transset-df --id "$WINDOWID" >/dev/null
-
-
-if [[ "$(uname)" == "Darwin" ]]; then
-  function newls() {
-      /opt/homebrew/bin/gls --color=always -C $@ | iconv -f utf-8-mac -t utf-8
-  }
-  alias oldls='/bin/ls'
-  alias ls='newls'
-
-  export PROMPT='%F{#0000ff}%n@%m:%F{#00ffff}$(print -P %~ | iconv -f utf-8-mac -t utf-8) %f%# ';
-  setopt PROMPT_SUBST
-else
-  alias ls='ls --color=auto'
-  export PROMPT='%F{blue}%n@%m:%F{cyan}%~ %f%# ';
-fi
+export PROMPT='%F{cyan}%n@%m:%F{magenta}%~ %f%# ';
 
 # Share .dircolors colors between fd and GNU ls on macOS and Linux.
 if [[ -r "$HOME/.dircolors" ]]; then
