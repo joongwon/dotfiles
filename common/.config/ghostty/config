@@ -5,6 +5,10 @@ theme = Gruvbox Dark Hard
 keybind = ctrl+shift+h=previous_tab
 keybind = ctrl+shift+l=next_tab
 keybind = ctrl+[=text:\x1b
+keybind = ctrl+alt+h=goto_split:left
+keybind = ctrl+alt+j=goto_split:down
+keybind = ctrl+alt+k=goto_split:up
+keybind = ctrl+alt+l=goto_split:right
 macos-option-as-alt = true
 clipboard-paste-protection = false
 background-opacity = 0.9

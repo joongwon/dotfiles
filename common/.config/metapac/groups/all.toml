@@ -80,7 +80,7 @@ packages = [
   "uwsm",
   "vulkan-nouveau",
   "wakeup-triggers",
-  "waybar-git",
+  "waybar",
   "webcord-bin",
   "wev",
   "wl-clipboard",
