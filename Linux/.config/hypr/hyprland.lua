@@ -168,7 +168,7 @@ hl.config {
 }
 
 -- Plugins
-local success, _ = pcall(function()
+if hl.plugin.hyprbars then
   hl.config {
     plugin = {
       hyprbars = {
@@ -177,27 +177,26 @@ local success, _ = pcall(function()
       },
     },
   }
-end)
-if not success then
+
+  hl.plugin.hyprbars.add_button {
+    icon = "",
+    action = [[hyprctl dispatch 'hl.dsp.window.close()']],
+    bg_color = "rgb(ff4040)",
+    fg_color = "rgb(ffffff)",
+    size = 16,
+  }
+
+  hl.plugin.hyprbars.add_button {
+    icon = "󱂬",
+    action = [[hyprctl dispatch 'hl.dsp.window.float { action = "toggle" }']],
+    bg_color = "rgb(ffffff)",
+    fg_color = "rgb(404040)",
+    size = 16,
+  }
+else
   hl.notification.create {
     text = "Failed to load hyprbars plugin.",
     timeout = 5000,
     icon = "error",
   }
 end
-
-hl.plugin.hyprbars.add_button {
-  icon = "",
-  action = [[hyprctl dispatch 'hl.dsp.window.close()']],
-  bg_color = "rgb(ff4040)",
-  fg_color = "rgb(ffffff)",
-  size = 16,
-}
-
-hl.plugin.hyprbars.add_button {
-  icon = "󱂬",
-  action = [[hyprctl dispatch 'hl.dsp.window.float { action = "toggle" }']],
-  bg_color = "rgb(ffffff)",
-  fg_color = "rgb(404040)",
-  size = 16,
-}
