@@ -53,7 +53,7 @@ toggle_transparent() -- default to transparent background
 vim.keymap.set("n", "<leader>tt", toggle_transparent, { desc = "Toggle transparent background" })
 
 -- conceal
-vim.api.nvim_set_hl(0, "Conceal", { bg = "Gray" })
+vim.api.nvim_set_hl(0, "Conceal", { bg = "NvimDarkGray4" })
 vim.keymap.set("n", "<leader>tc", function()
   local conceallevel = vim.opt.conceallevel:get()
   if conceallevel == 0 then
@@ -149,11 +149,12 @@ local plugins = {
     })
   end,
 
-  ["leanprover/lean.nvim"] = function()
+  ["Julian/lean.nvim"] = function()
     vim.g.lean_config = {
       mappings = true,
     }
   end,
+  --]]
 
   ["lervag/vimtex"] = function()
     vim.g.vimtex_fold_enabled = 1
@@ -358,13 +359,14 @@ local plugins = {
       }
     end, { desc = "Format file" })
   end,
+  --]]
 
   ["nvim-treesitter/nvim-treesitter"] = true,
   ["lewis6991/ts-install.nvim"] = function()
     require("ts-install").setup {
       install_dir = vim.fn.stdpath "data" .. "/ts-install",
 
-      auto_install = true,
+      -- auto_install = true,
       auto_update = true,
 
       parsers = {

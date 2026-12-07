@@ -31,7 +31,20 @@ eval $(opam env)
 
 command -v direnv >/dev/null 2>&1 && eval "$(direnv hook zsh)"
 
-export PROMPT='%F{cyan}%n@%m:%F{magenta}%~ %f%# ';
+case "$(hostname)" in
+  "csehelp")
+    # orange
+    PROMPT_COLOR="%F{202}"
+    ;;
+  "ropas")
+    # sky blue
+    PROMPT_COLOR="%F{081}"
+    ;;
+  *)
+    PROMPT_COLOR="%F{cyan}"
+    ;;
+esac
+export PROMPT="$PROMPT_COLOR"'%n@%m:%F{magenta}%~ %f%# ';
 
 # Share .dircolors colors between fd and GNU ls on macOS and Linux.
 if [[ -r "$HOME/.dircolors" ]]; then

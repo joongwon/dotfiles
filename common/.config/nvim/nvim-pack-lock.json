@@ -1,7 +1,7 @@
 {
   "plugins": {
     "Coqtail": {
-      "rev": "8e5427f8048ee94acde03c339d7b14a0e8c7cf89",
+      "rev": "806008396394664c341fe79ac96ef775942cfbe3",
       "src": "https://github.com/whonore/Coqtail"
     },
     "aerial.nvim": {
@@ -9,11 +9,11 @@
       "src": "https://github.com/stevearc/aerial.nvim"
     },
     "blink.cmp": {
-      "rev": "9dcb1f3a9164f10c8950a790aace576f2e89dc78",
+      "rev": "3d3631f641e6e9b60066f269f435d23c524ceeb0",
       "src": "https://github.com/saghen/blink.cmp"
     },
     "blink.lib": {
-      "rev": "5876dd95deeb70aadbe9f1c0b7117a135061cdac",
+      "rev": "fd9a48ebbe6ec30d5dfcc5b42c243941ccdca1aa",
       "src": "https://github.com/saghen/blink.lib"
     },
     "bufferline.nvim": {
@@ -21,11 +21,11 @@
       "src": "https://github.com/akinsho/bufferline.nvim"
     },
     "cmp-nvim-lsp": {
-      "rev": "cbc7b02bb99fae35cb42f514762b89b5126651ef",
+      "rev": "cd4ee08a988deb47ac3726f418fb27fe1a95729d",
       "src": "https://github.com/hrsh7th/cmp-nvim-lsp"
     },
     "conform.nvim": {
-      "rev": "619363c30309d29ffa631e67c8183f2a72caa373",
+      "rev": "016802de402556da54c36bd7359b441266b01cdd",
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "copilot.vim": {
@@ -33,35 +33,35 @@
       "src": "https://github.com/github/copilot.vim"
     },
     "fyler.nvim": {
-      "rev": "377540cefb9d8162e92487507708c07da65cf5f6",
+      "rev": "8fe34a34fdd307ee762a2099be90b259fce39d21",
       "src": "https://github.com/FylerOrg/fyler.nvim"
     },
     "fzf-lua": {
-      "rev": "532d463f5c83595192fe740572d8fd6902b2217a",
+      "rev": "a8312697c30b4d3b110fa3dc56e3699107aed9a0",
       "src": "https://github.com/ibhagwan/fzf-lua"
     },
     "fzf.vim": {
-      "rev": "d2a59a992a2455f609c0fde2ebd84427ea8f919a",
+      "rev": "fe5f1fd45418c1a4d905f44a59357008058cc789",
       "src": "https://github.com/junegunn/fzf.vim"
     },
     "lean.nvim": {
-      "rev": "c2d274ed26192fbf43f222d24a8f0d08d1c617f9",
-      "src": "https://github.com/julian/lean.nvim"
+      "rev": "5f759412341a370ac7a9e3308fb99d597f2970b3",
+      "src": "https://github.com/Julian/lean.nvim"
     },
     "lualine.nvim": {
       "rev": "221ce6b2d999187044529f49da6554a92f740a96",
       "src": "https://github.com/nvim-lualine/lualine.nvim"
     },
     "nvim-cmp": {
-      "rev": "2ffe79f1f021def8dd1fcd81deb16f1bb0d989f3",
+      "rev": "fe29aba4117227a6df637bc41e4b4fb4e98864a0",
       "src": "https://github.com/hrsh7th/nvim-cmp"
     },
     "nvim-treesitter": {
-      "rev": "7248feaca45e4d944591497964bc19afa89ad1c6",
+      "rev": "37e52c733ada9d8d544d53a763140ef1ba404353",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "oil.nvim": {
-      "rev": "b73018b75affd13fa38e2fc94ef753b465f770d7",
+      "rev": "d3733d933833a0e59b813ecec99341527adf0c28",
       "src": "https://github.com/stevearc/oil.nvim"
     },
     "overleaf-autosync.nvim": {
@@ -69,7 +69,7 @@
       "src": "https://github.com/joongwon/overleaf-autosync.nvim"
     },
     "ts-install.nvim": {
-      "rev": "7c5569256212d17041d5f3057e5fcbaf646f6643",
+      "rev": "2d7f11ef37f0b6f7d073a177aac63ed3c2c002ad",
       "src": "https://github.com/lewis6991/ts-install.nvim"
     },
     "vim-reason-plus": {
@@ -77,7 +77,7 @@
       "src": "https://github.com/reasonml-editor/vim-reason-plus"
     },
     "vimtex": {
-      "rev": "6368e31fdaf766ff908a2c06e9ee14fc66dec409",
+      "rev": "90cd6619728df9f6161e5691ac247f0fe3437462",
       "src": "https://github.com/lervag/vimtex"
     }
   }
