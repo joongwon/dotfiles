@@ -9,11 +9,6 @@ if ! command -v stow >/dev/null 2>&1; then
   exit 1
 fi
 
-if ! command -v metapac >/dev/null 2>&1; then
-  echo "error: metapac is required but not installed" >&2
-  exit 1
-fi
-
 # Prevent linking whole systemd directory,
 # so that *.wants directories are not created in this repo.
 if [ ! -d "$HOME/.config/systemd/user" ]; then
@@ -44,6 +39,10 @@ echo "Stowing packages for $hostname: ${packages[*]}"
 stow -R -t "$HOME" "${packages[@]}"
 echo "Stowing complete."
 
-echo "Running metapac"
-metapac sync
-echo "Metapac complete."
+if ! command -v metapac >/dev/null 2>&1; then
+  echo "warning: metapac is not installed; skipping..." >&2
+else
+  echo "Running metapac"
+  metapac sync
+  echo "Metapac complete."
+fi
