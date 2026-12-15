@@ -17,6 +17,7 @@ vim.opt.title = true
 vim.opt.foldcolumn = "1"
 vim.opt.termguicolors = true
 vim.opt.background = "dark"
+vim.g.clipboard = "osc52"
 
 -- diagnostic
 vim.diagnostic.config { virtual_text = true }
