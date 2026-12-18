@@ -66,9 +66,9 @@ esac
 # pnpm end
 
 # gruvbox colors for less
-export LESS_TERMCAP_md=$'\e[38;5;88m'
-export LESS_TERMCAP_us=$'\e[38;5;130m'
-export LESS_TERMCAP_so=$'\e[38;5;214m'
+export LESS_TERMCAP_md=$'\e[1;38;5;214m'
+export LESS_TERMCAP_us=$'\e[4;38;5;142m'
+export LESS_TERMCAP_so=$'\e[38;5;235;48;5;214m'
 export LESS_TERMCAP_me=$'\e[0m'
 export LESS_TERMCAP_ue=$'\e[0m'
 export LESS_TERMCAP_se=$'\e[0m'
