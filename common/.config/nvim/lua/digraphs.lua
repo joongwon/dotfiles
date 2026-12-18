@@ -17,6 +17,7 @@ vim.fn.digraph_set("\\-", "⊢")
 vim.fn.digraph_set("-/", "∖")
 vim.fn.digraph_set("~=", "≅")
 vim.fn.digraph_set("**", "⋆")
+vim.fn.digraph_set("#>", "▸")
 
 -- Cursive letters
 vim.fn.digraph_set("/a", "𝒶")
