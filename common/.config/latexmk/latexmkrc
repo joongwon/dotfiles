@@ -9,3 +9,7 @@ if ($^O eq 'linux') {
     $pdf_update_command = "xpdf -remote %R reload";
   }
 }
+
+$pdf_mode = 5;
+$out_dir = '_out';
+$aux_dir = '_aux';
