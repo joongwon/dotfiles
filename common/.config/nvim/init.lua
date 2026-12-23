@@ -105,6 +105,13 @@ local lspcfgs = {
     cmd = { "basedpyright-langserver", "--stdio" },
     filetypes = { "python" },
     root_markers = { { "pyproject.toml" }, { "setup.py" }, { "pyrightconfig.json" } },
+    settings = {
+      basedpyright = {
+        analysis = {
+          typeCheckingMode = "standard",
+        },
+      },
+    },
   },
   tsserver = {
     cmd = { "typescript-language-server", "--stdio" },
