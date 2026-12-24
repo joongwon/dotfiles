@@ -31,7 +31,10 @@ eval $(opam env)
 
 command -v direnv >/dev/null 2>&1 && eval "$(direnv hook zsh)"
 
-case "$(hostname)" in
+# Retrieve the hostname using hostname command or /etc/hostname file
+HOSTNAME=$(hostname 2>/dev/null || cat /etc/hostname 2>/dev/null)
+
+case "$HOSTNAME" in
   "csehelp")
     # orange
     PROMPT_COLOR="%F{202}"
