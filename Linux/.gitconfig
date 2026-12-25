@@ -16,3 +16,5 @@
 	helper = libsecret
 [pull]
 	ff = only
+[mergetool]
+	keepBackup = false
