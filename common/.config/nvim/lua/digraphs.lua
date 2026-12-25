@@ -18,6 +18,7 @@ vim.fn.digraph_set("-/", "∖")
 vim.fn.digraph_set("~=", "≅")
 vim.fn.digraph_set("**", "⋆")
 vim.fn.digraph_set("#>", "▸")
+vim.fn.digraph_set("~>", "⤳")
 
 -- Cursive letters
 vim.fn.digraph_set("/a", "𝒶")
@@ -244,6 +245,10 @@ vim.fn.digraph_set("S7", "⁷")
 vim.fn.digraph_set("S8", "⁸")
 vim.fn.digraph_set("S9", "⁹")
 
+-- Superscript symbols
+vim.fn.digraph_set("S+", "⁺")
+vim.fn.digraph_set("S-", "⁻")
+
 -- Subscript lowercase
 vim.fn.digraph_set("sa", "ₐ")
 vim.fn.digraph_set("se", "ₑ")
@@ -274,3 +279,15 @@ vim.fn.digraph_set("s6", "₆")
 vim.fn.digraph_set("s7", "₇")
 vim.fn.digraph_set("s8", "₈")
 vim.fn.digraph_set("s9", "₉")
+
+-- Blackboard bold digits
+vim.fn.digraph_set("11", "𝟙")
+vim.fn.digraph_set("22", "𝟚")
+vim.fn.digraph_set("33", "𝟛")
+vim.fn.digraph_set("44", "𝟜")
+vim.fn.digraph_set("55", "𝟝")
+vim.fn.digraph_set("66", "𝟞")
+vim.fn.digraph_set("77", "𝟟")
+vim.fn.digraph_set("88", "𝟠")
+vim.fn.digraph_set("99", "𝟡")
+vim.fn.digraph_set("00", "𝟘")

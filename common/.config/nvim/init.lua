@@ -35,7 +35,7 @@ vim.keymap.set("n", "gr", vim.lsp.buf.references, { desc = "Find references" })
 vim.keymap.set("n", "gb", "<cmd>bnext<cr>", { desc = "Next buffer" })
 vim.keymap.set("n", "gB", "<cmd>bprevious<cr>", { desc = "Previous buffer" })
 
--- jsonc disable false positive highlight
+-- jsonc disable false highlight
 vim.api.nvim_create_autocmd("FileType", {
   pattern = "jsonc",
   callback = function()
@@ -44,6 +44,7 @@ vim.api.nvim_create_autocmd("FileType", {
 })
 
 -- transparent background
+---@type string | integer?
 local next_normal_bg = "none"
 local function toggle_transparent()
   local current_normal_bg = vim.api.nvim_get_hl(0, { name = "Normal" }).bg
@@ -288,6 +289,7 @@ local plugins = {
         [3] = "TeX ✗",
       })[compiler.status] or ""
     end
+
     local lualine = require "lualine"
     lualine.setup {
       options = {
@@ -432,19 +434,20 @@ local plugins = {
 
   ["ibhagwan/fzf-lua"] = function()
     local fzf = require "fzf-lua"
+    fzf.setup {
+      files = {
+        hidden = true,
+        follow = true,
+        no_ignore = false,
+        rg_opts = "--color=never --files --type=all",
+        fd_opts = "--color=never --type file --type directory --type symlink",
+      },
+    }
 
-    local base_fd = "fd --color=always -H -tf -td -tl -u -E .git -E node_modules -E __pycache__ -E .venv -E _opam -- . "
-    local base_rg =
-      "rg --column --line-number --no-heading --color=always --smart-case --hidden --glob '!.git/*' --glob '!node_modules/*' --glob '!__pycache__/*' --glob '!.venv/*' --glob '!_opam/*' "
-    vim.keymap.set("n", "<leader>ff", function()
-      return fzf.fzf_exec(base_fd, { prompt = "files> ", actions = fzf.defaults.actions.files })
-    end, { desc = "FZF Find files" })
-    vim.keymap.set("n", "<leader>fc", function()
-      return fzf.fzf_exec(base_fd .. "~/dotfiles", { prompt = "dotfiles> ", actions = fzf.defaults.actions.files })
-    end, { desc = "FZF Find config files" })
-    vim.keymap.set("n", "<leader>fg", function()
-      return fzf.fzf_live(base_rg, { prompt = "grep> ", actions = fzf.defaults.actions.files })
-    end, { desc = "FZF Ripgrep" })
+    vim.keymap.set("n", "<leader>ff", fzf.files, { desc = "FZF Find files" })
+    vim.keymap.set("n", "<leader>fa", function() return fzf.files { no_ignore = true } end, { desc = "FZF Find all files" })
+    vim.keymap.set("n", "<leader>fc", function() return fzf.files { cwd = "~/dotfiles" } end, { desc = "FZF Find config files" })
+    vim.keymap.set("n", "<leader>f?", fzf.live_grep, { desc = "FZF Ripgrep" })
   end,
 }
 
